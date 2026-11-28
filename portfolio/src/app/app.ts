@@ -1,35 +1,44 @@
-import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
-import { NavbarComponent } from './shared/components/navbar/navbar.component';
-import { FooterComponent } from './shared/components/footer/footer.component';
+import { DOCUMENT, Component, computed, effect, inject, signal } from '@angular/core';
+import { Title } from '@angular/platform-browser';
+import { CONTENT, Lang } from './content';
+
+const read = (key: string): string | null => {
+  try { return localStorage.getItem(key); } catch { return null; }
+};
+const save = (key: string, value: string): void => {
+  try { localStorage.setItem(key, value); } catch { /* sin almacenamiento */ }
+};
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, NavbarComponent, FooterComponent],
-  template: `
-    <a href="#main-content" class="skip-link">Saltar al contenido</a>
-
-    <!-- Ambient light blobs — what the glass cards blur against -->
-    <div class="bg-blobs" aria-hidden="true">
-      <div class="blob blob-1"></div>
-      <div class="blob blob-2"></div>
-      <div class="blob blob-3"></div>
-      <div class="blob blob-4"></div>
-    </div>
-
-    <app-navbar />
-    <main id="main-content">
-      <router-outlet />
-    </main>
-    <app-footer />
-  `,
-  styles: [`
-    :host {
-      display: flex;
-      flex-direction: column;
-      min-height: 100vh;
-    }
-    main { flex: 1; }
-  `],
+  templateUrl: './app.html',
 })
-export class App {}
+export class App {
+  private readonly document = inject(DOCUMENT);
+  private readonly title = inject(Title);
+
+  // Por defecto: inglés y modo claro
+  readonly lang = signal<Lang>(read('lang') === 'es' ? 'es' : 'en');
+  readonly dark = signal(read('theme') === 'dark');
+  readonly t = computed(() => CONTENT[this.lang()]);
+
+  constructor() {
+    effect(() => {
+      this.document.documentElement.lang = this.lang();
+      this.title.setTitle(this.t().title);
+    });
+    effect(() => {
+      this.document.documentElement.dataset['theme'] = this.dark() ? 'dark' : 'light';
+    });
+  }
+
+  toggleLang(): void {
+    this.lang.update((l) => (l === 'en' ? 'es' : 'en'));
+    save('lang', this.lang());
+  }
+
+  toggleTheme(): void {
+    this.dark.update((d) => !d);
+    save('theme', this.dark() ? 'dark' : 'light');
+  }
+}

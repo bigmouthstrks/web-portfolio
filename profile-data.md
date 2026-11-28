@@ -1,229 +1,111 @@
 ---
-source: "https://www.linkedin.com/in/bigmouthstrks/"
-exported_at: "2026-05-08T01:43:45.255Z"
-title: "Benjamín Cáceres Ramírez | LinkedIn"
+source: "linkedin_profile.pdf (exportación de LinkedIn)"
+linkedin: "https://www.linkedin.com/in/bigmouthstrks/"
+extracted_at: "2026-11-28"
 ---
 
-# bigmouthstrks
+# Benjamín Cáceres Ramírez
 
-Benjamín (Andrés) Cáceres Ramírez · Valparaíso, Región de Valparaíso, Chile
+Senior Software Engineer | iOS (Swift) · Flutter · Android | Backend Node.js/TypeScript | Co-founder
 
-## About
+Valparaíso, Región de Valparaíso, Chile
 
-Soy un Ingeniero de Software residente en Valparaíso, Chile. Súmamente creativo y facilmente adaptable a diferentes equipos y ambientes de trabajo. Poseo diversas capacidades que me hacen altamente competente en los procesos de diseño y desarrollo de diferentes productos de software. Actualmente especializado en aplicaciones y desarrollo iOS con Swift. … más
+## Datos clave
 
-## Experience
+- Más de 5 años de experiencia.
+- Especialidad: iOS con Swift, con base full stack.
+- Productos financieros de Banco Falabella: más de 3 millones de usuarios activos.
+- SDKs distribuidos para aplicaciones nativas e híbridas.
+- Intereses actuales: backend, tecnologías web e inteligencia artificial.
+- Abierto a oportunidades internacionales y reubicación.
 
-- Experiencia
-- Mobile Software Engineer
-- Falabella Financiero · Jornada completa
-- feb. 2023 - actualidad · 3 años 4 meses
-- Región Metropolitana de Santiago, Chile · En remoto
-- Resolución de problemas, Comunicación y 4 aptitudes más
-- Ingeniero de Software Independiente
-- Independiente (freelance) · Jornada parcial
-- ene. 2022 - actualidad · 4 años 5 meses
-- Remote · En remoto
-- Desarrollo Full Stack, TypeScript y 4 aptitudes más
-- Co-Founder
-- Matchbook Chile · Jornada parcial
-- ago. 2021 - feb. 2025 · 3 años 7 meses
-- Valparaíso, Chile · Presencial
-- - Dirección del equipo de desarrollo. - Planificación de proyectos de software. - Programación con Node, Express, Postgres y Sequelize. - Diseño de prototipos y maquetas web y mobile con Adobe XD y Figma.
-- Matchbook, una nueva plataforma para comprar y vender libros usados | DFMAS
-- Diario Financiero
-- Resolución de problemas, Comunicación y 3 aptitudes más
-- Desarrollador iOS
-- Trust Technologies · Jornada completa
-- mar. 2021 - feb. 2023 · 2 años
-- Valparaíso, Chile
-- Desarrollador de WordPress
-- I. Municipalidad de Valparaíso · Jornada completa
-- dic. 2020 - mar. 2021 · 4 meses
-- - Implementación de plugins Wordpress - Desarrollo de funcionalidades y vistas en página web Wordpress - Mantenimiento, detección y corrección de errores en plataforma web de la Red de Salud Popular Valparaíso
-- PHP, WordPress y 2 aptitudes más
-- Empírica
-- 6 meses
-- Desarrollador de aplicaciones para móviles
-- Jornada completa
-- sept. 2020 - dic. 2020 · 4 meses
-- Diseño y Desarrollo de aplicación móvil para digitalizar proceso de Control de Calidad para Laboratorios de Plantas concentradoras. Se utilizaron las tecnologías Flutter, Dart y Google Firebase.
-- Aptitudes: Resolución de problemas, Flutter y 4 aptitudes más
-- Desarrollador de Python
-- Contrato de prácticas
-- jul. 2020 - ago. 2020 · 2 meses
-- Desarrollo de aplicaciones para procesamiento de datos y creación de bases de datos en Excel utilizando Python, TkInter y Pandas.
-- Aptitudes: Python, Resolución de problemas y 2 aptitudes más
-- Idioma del perfil
-- Español
-- Dinos por qué no quieres ver esto
-- Tus comentarios nos ayudarán a mejorar
-- Me molesta o no me interesa
-- He visto el anuncio demasiadas veces
-- Si crees que esta publicación incumple nuestras Políticas para la comunidad profesional, avísanos.
-- Otros perfiles vistos por tus visitantes
-- Solo para ti
-- Alguien en Banmerchant
-- Periodista en el sector de Desarrollo de software personalizado de sistemas de TI
-- Desarrollador de software en el sector de Desarrollo de software de Área metropolitana de Querétaro
+## Extracto
 
-## Education
+Ingeniero de Software con más de 5 años de experiencia, especializado en desarrollo iOS con Swift y con una base sólida en desarrollo full stack. He trabajado en productos financieros de escala para Banco Falabella, contribuyendo a aplicaciones con más de 3 millones de usuarios activos, y he desarrollado SDKs distribuidos para aplicaciones nativas e híbridas. Me encuentro en una etapa de expansión profesional, con interés activo en backend, tecnologías web e inteligencia artificial. Disfruto los desafíos técnicos complejos y me adapto con facilidad a distintos equipos y entornos de trabajo. Abierto a oportunidades internacionales y reubicación.
 
-- Educación
-- Universidad Andrés Bello
-- Ingeniería en Computación e Informática, Ingeniería
-- mar. 2025 – ago. 2027
-- Grado académico de Licenciado en Ingeniería
-- Malla Curricular Ingeniería en Computación e Informática UNAB Advance
-- Universidad Técnica Federico Santa María
-- Técnico en Informática, Informatics
-- 2016 – 2020
-- Nota: Título de Técnico Universitario en Informática
-- Aptitudes: Desarrollo de aplicaciones, Programación orientada a objetos (OOP) y 3 aptitudes más
-- Idioma del perfil
-- Español
-- Dinos por qué no quieres ver esto
-- Tus comentarios nos ayudarán a mejorar
-- Me molesta o no me interesa
-- He visto el anuncio demasiadas veces
-- Si crees que esta publicación incumple nuestras Políticas para la comunidad profesional, avísanos.
-- Otros perfiles vistos por tus visitantes
-- Solo para ti
-- Alguien en Banmerchant
-- Periodista en el sector de Desarrollo de software personalizado de sistemas de TI
-- Desarrollador de software en el sector de Desarrollo de software de Área metropolitana de Querétaro
+## Experiencia
 
-## Licenses & certifications
+### Mobile Software Engineer (iOS) · Banco Falabella
+Febrero 2023 – presente · Región Metropolitana de Santiago
 
-- Dinos por qué no quieres ver esto
-- Tus comentarios nos ayudarán a mejorar
-- Me molesta o no me interesa
-- He visto el anuncio demasiadas veces
-- Si crees que esta publicación incumple nuestras Políticas para la comunidad profesional, avísanos.
-- Otros perfiles vistos por tus visitantes
-- Solo para ti
-- Alguien en Banmerchant
-- Periodista en el sector de Desarrollo de software personalizado de sistemas de TI
-- Desarrollador de software en el sector de Desarrollo de software de Área metropolitana de Querétaro
+Desarrollo iOS (Swift) en productos financieros de Banco Falabella Chile y Colombia, con impacto directo en más de 3M de usuarios activos.
 
-## Skills
+- Lideré funcionalidades en Tarjetas de Crédito, Estados de Cuenta, Aumento de Cupo y Home.
+- Amplié mi perfil a web (Angular, Web Components) y backend (NestJS, TypeScript, Redis, Nullplatform).
+- Mentor voluntario en el onboarding de nuevos desarrolladores de la comunidad iOS.
 
-- Aptitudes
-- Dinos por qué no quieres ver esto
-- Tus comentarios nos ayudarán a mejorar
-- Me molesta o no me interesa
-- He visto el anuncio demasiadas veces
-- Si crees que esta publicación incumple nuestras Políticas para la comunidad profesional, avísanos.
-- Otros perfiles vistos por tus visitantes
-- Solo para ti
-- Alguien en Banmerchant
-- Periodista en el sector de Desarrollo de software personalizado de sistemas de TI
-- Desarrollador de software en el sector de Desarrollo de software de Área metropolitana de Querétaro
+Funcionalidades destacadas:
 
-## Recommendations
+- Tarjetas de Crédito y Estados de Cuenta: app Chile (+3M usuarios)
+- Aumento de Cupo: app Colombia (~1M usuarios)
+- Carrusel de Alianzas y Beneficios: app Colombia
+- Configuración y reemisión de tarjetas: app Colombia
+- Configuración de cupo para tarjeta de crédito
+- Integración con Apple Wallet
 
-- Recomendaciones
-- Recibidas
-- Enviadas
-- Pendiente
-- Dinos por qué no quieres ver esto
-- Tus comentarios nos ayudarán a mejorar
-- Me molesta o no me interesa
-- He visto el anuncio demasiadas veces
-- Si crees que esta publicación incumple nuestras Políticas para la comunidad profesional, avísanos.
-- Otros perfiles vistos por tus visitantes
-- Solo para ti
-- Alguien en Banmerchant
-- Periodista en el sector de Desarrollo de software personalizado de sistemas de TI
-- Desarrollador de software en el sector de Desarrollo de software de Área metropolitana de Querétaro
+Stack:
 
-## Courses
+- iOS: Swift, UIKit (Storyboard, XIB, View Code), VIPER, MVP, MVVM
+- Testing y QA: XCTest, Quick, Nimble, Zephyr, Charles
+- Integración: Apollo GraphQL, REST
+- Web y backend: Angular, NestJS, TypeScript, Redis, Nullplatform
+- CI/CD y distribución: Bitrise, Fastlane, CocoaPods, npm, TestFlight, App Store
 
-- Dinos por qué no quieres ver esto
-- Tus comentarios nos ayudarán a mejorar
-- Me molesta o no me interesa
-- He visto el anuncio demasiadas veces
-- Si crees que esta publicación incumple nuestras Políticas para la comunidad profesional, avísanos.
-- Otros perfiles vistos por tus visitantes
-- Solo para ti
-- Alguien en Banmerchant
-- Periodista en el sector de Desarrollo de software personalizado de sistemas de TI
-- Desarrollador de software en el sector de Desarrollo de software de Área metropolitana de Querétaro
+Portafolios: Resolución Digital, Saldos y Movimientos, Fanatizar
 
-## Languages
+### Freelance Software Engineer · Independiente
+Enero 2022 – presente · Remoto
 
-- **Idiomas** -- Español
-- **Competencia bilingüe o nativa** -- Inglés
-- **Portugués** -- Competencia básica
-- **Dinos por qué no quieres ver esto** -- Tus comentarios nos ayudarán a mejorar
-- **Me molesta o no me interesa** -- He visto el anuncio demasiadas veces
-- **Si crees que esta publicación incumple nuestras Políticas para la comunidad profesional, avísanos.** -- Otros perfiles vistos por tus visitantes
-- **Solo para ti** -- Alguien en Banmerchant
-- **Periodista en el sector de Desarrollo de software personalizado de sistemas de TI** -- Desarrollador de software en el sector de Desarrollo de software de Área metropolitana de Querétaro
+Software web y mobile para negocios y emprendedores de Viña del Mar y Valparaíso.
 
-## Publications
+### Co-Founder · Matchbook Chile
+Agosto 2021 – febrero 2025 · Valparaíso
 
-- Publicaciones
-- No hay nada que ver en estos momentos
-- Cuando añadas nuevas publicaciones, aparecerán aquí.
-- Añadir publicaciones
-- Dinos por qué no quieres ver esto
-- Tus comentarios nos ayudarán a mejorar
-- Me molesta o no me interesa
-- He visto el anuncio demasiadas veces
-- Si crees que esta publicación incumple nuestras Políticas para la comunidad profesional, avísanos.
-- Otros perfiles vistos por tus visitantes
-- Solo para ti
-- Alguien en Banmerchant
-- Periodista en el sector de Desarrollo de software personalizado de sistemas de TI
-- Desarrollador de software en el sector de Desarrollo de software de Área metropolitana de Querétaro
+- Dirección del equipo de desarrollo.
+- Planificación de proyectos de software.
+- Programación con Node, Express, Postgres y Sequelize.
+- Prototipos y maquetas web y mobile con Adobe XD y Figma.
 
-## Interests
+### iOS Software Engineer · Trust Technologies
+Marzo 2021 – febrero 2023 · Valparaíso
 
-- Intereses
-- Top Voices
-- Empresas
-- Grupos
-- Newsletters
-- Instituciones educativas
-- Satya Nadella
-- · 3er
-- Chairman and CEO at Microsoft
-- 11.978.420 seguidores
-- Bill Gates
-- · 3er+
-- Chair, Gates Foundation and Founder, Breakthrough Energy
-- 40.308.114 seguidores
-- Freddy Vega
-- • 2º
-- CEO and Founder at Platzi: Latin America's School of Technology
-- 308.887 seguidores
-- Enzo Cavalie
-- Podcast @Startupeable | Investing in AI + work, health & learning @Reach Capital
-- 77.532 seguidores
-- Ryan Roslansky
-- Executive Vice President at Microsoft
-- 948.130 seguidores
-- Eva Porto Soto
-- · 1er
-- Psicóloga, conferenciante y autora | Consigue el empleo que quieres 🚀 | Currículum • Entrevista • Carrera Profesional | LinkedIn Top Voice 2023 | @evaportorrhh
-- 184.101 seguidores
-- Carlos Aravena
-- Servicio al cliente y CEO de Poliglota.org (YC W2021). Co-founder. Transformando el aprendizaje de idiomas en una experiencia real, social y práctica para miles de profesionales y empresas en Hispanoamérica.
-- 132.082 seguidores
-- Dolf van den Brink
-- Chairman and CEO at The HEINEKEN Company
-- 121.694 seguidores
-- Iker Casillas
-- Former Athlete | Sportstech Investor (SportBoost)
-- 84.338 seguidores
-- Dinos por qué no quieres ver esto
-- Tus comentarios nos ayudarán a mejorar
-- Me molesta o no me interesa
-- He visto el anuncio demasiadas veces
-- Si crees que esta publicación incumple nuestras Políticas para la comunidad profesional, avísanos.
-- Otros perfiles vistos por tus visitantes
-- Solo para ti
-- Alguien en Banmerchant
-- Periodista en el sector de Desarrollo de software personalizado de sistemas de TI
-- Desarrollador de software en el sector de Desarrollo de software de Área metropolitana de Querétaro
+Aplicaciones iOS en Swift con UIKit (vistas programáticas y Storyboard). SDKs y bibliotecas internas para aplicaciones nativas e híbridas: autenticación, identidad biométrica, información de dispositivo, auditorías y notificaciones.
+
+- Aplicaciones: Cover Me, Vixonic
+- SDKs: SingleSignOn, DeviceInfo, BioIdentity, Audits, Notification
+- Arquitectura: VIPER, MVVM, MVC, Coordinator
+- Servicios: API REST con Alamofire y URLSession
+- Dependencias: Carthage, CocoaPods, XCFrameworks
+- CI/CD: Fastlane
+
+### Software Engineer · I. Municipalidad de Valparaíso
+Diciembre 2020 – marzo 2021 · Valparaíso
+
+Implementación de mejoras en plataformas web.
+
+### Software Engineer · Empírica
+Julio 2020 – diciembre 2020 · Gran Santiago
+
+Automatización de procesos con scripting en Python y desarrollo de aplicaciones móviles con Flutter y Firebase.
+
+## Educación
+
+- **Universidad Andrés Bello**: Ingeniería en Computación e Informática (estudios, 2025)
+- **Universidad Técnica Federico Santa María**: Técnico en Informática (2016 – 2020)
+
+## Certificaciones
+
+- LLM Application Evaluation with LangSmith
+- Python Essentials 1
+- Gen AI Academy - Ruta Devs
+- KOE Programa Bilingüe
+
+## Aptitudes principales
+
+Web Components, NestJS, Software Development
+
+## Idiomas
+
+- Español: nativo o bilingüe
+- Inglés: nativo o bilingüe
+- Portugués: básico
